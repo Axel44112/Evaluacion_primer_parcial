@@ -1,0 +1,18 @@
+# Directorios de compilación
+[Bb]in/
+[Oo]bj/
+
+# Bases de datos SQLite generadas localmente
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+
+# Archivos específicos del usuario e IDE
+.vs/
+.idea/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
